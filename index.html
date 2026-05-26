@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Diagnóstico de Maturidade Digital</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- Cabeçalho -->
+    <header>
+      <h1>Diagnóstico de Maturidade Digital</h1>
+      <p>Descubra o nível digital da sua empresa (simples e rápido)</p>
+    </header>
+
+    <!-- Formulário (vai aparecer primeiro) -->
+    <div id="form-section" class="section active">
+      <h2>1. Informações da empresa</h2>
+      <form id="info-form">
+        <label>Nome da empresa:</label>
+        <input type="text" id="company-name" required>
+
+        <label>Tamanho da empresa:</label>
+        <select id="company-size" required>
+          <option value="">Selecione...</option>
+          <option value="1-10">1 a 10 funcionários</option>
+          <option value="11-50">11 a 50 funcionários</option>
+          <option value="51+">Mais de 50 funcionários</option>
+        </select>
+
+        <button type="button" id="next-to-questions">Próximo →</button>
+      </form>
+
+      <div id="questions-part" style="display:none;">
+        <h2>2. Responda sobre sua empresa</h2>
+        <form id="diagnostic-form"></form>
+        <button type="button" id="prev">Voltar</button>
+        <button type="button" id="finish">Finalizar e ver resultado</button>
+      </div>
+    </div>
+
+    <!-- Resultado (escondido no início) -->
+    <div id="result-section" class="section">
+      <h2>Resultado do seu diagnóstico</h2>
+      <div id="result-content"></div>
+      <button id="new-diagnostic">Fazer novo diagnóstico</button>
+    </div>
+
+  </div>
+
+  <script src="questions.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
